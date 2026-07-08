@@ -1,0 +1,34 @@
+{
+  "measurements": [
+    {
+      "id": "chest",
+      "name": "سینه",
+      "unit": "cm",
+      "description": "محیط سینه"
+    },
+    {
+      "id": "waist",
+      "name": "کمر",
+      "unit": "cm",
+      "description": "محیط کمر"
+    },
+    {
+      "id": "hip",
+      "name": "باسن",
+      "unit": "cm",
+      "description": "محیط باسن"
+    },
+    {
+      "id": "shoulder",
+      "name": "شانه",
+      "unit": "cm",
+      "description": "عرض شانه"
+    },
+    {
+      "id": "length",
+      "name": "طول",
+      "unit": "cm",
+      "description": "طول کل"
+    }
+  ]
+}

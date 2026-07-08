@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "standard_size": {
+      "M": {
+        "chest": 96,
+        "waist": 80,
+        "hip": 96,
+        "shoulder": 42,
+        "length": 72
+      },
+      "L": {
+        "chest": 104,
+        "waist": 88,
+        "hip": 104,
+        "shoulder": 44,
+        "length": 74
+      },
+      "XL": {
+        "chest": 112,
+        "waist": 96,
+        "hip": 112,
+        "shoulder": 46,
+        "length": 76
+      }
+    }
+  }
+}

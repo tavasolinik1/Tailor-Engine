@@ -1,0 +1,10 @@
+{
+  "muller_formulas": {
+    "chest_width": "{chest} * 0.5",
+    "back_width": "{chest} * 0.35",
+    "front_width": "{chest} * 0.48",
+    "sleeve_width": "{shoulder} * 0.5",
+    "sleeve_length": "{length} * 0.6",
+    "waist_dart": "({chest} - {waist}) * 0.15"
+  }
+}
